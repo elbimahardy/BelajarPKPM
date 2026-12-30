@@ -1,4 +1,4 @@
-# Peta Angka — belajar PK & PM UTBK sambil main
+# Peta Angka belajar PK & PM UTBK sambil main
 
 Buka `index.html` di browser (Chrome/Edge/Firefox/Safari). Tidak perlu instalasi atau internet.
 Progres tersimpan di browser itu (localStorage).
